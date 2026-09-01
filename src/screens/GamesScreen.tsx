@@ -29,7 +29,7 @@ export function GamesScreen({}: Props) {
     <View style={styles.container}>
       <ScrollView
         showsVerticalScrollIndicator={false}
-        contentContainerStyle={{paddingTop: insets.top + 10, paddingBottom: insets.bottom + 120}}>
+        contentContainerStyle={{paddingTop: insets.top + 10, paddingBottom: insets.bottom + 160}}>
         <View style={styles.content}>
           <Text style={styles.kicker}>BEGINNER FRIENDLY</Text>
           <Text style={styles.title}>Game Guide</Text>

@@ -1,4 +1,4 @@
-package com.casinoaustriaeveningguide
+package com.casinoaustria.eveningguide
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

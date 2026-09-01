@@ -21,7 +21,7 @@ export function UpcomingEventsScreen({navigation}: Props) {
     <View style={styles.container}>
       <ScrollView
         showsVerticalScrollIndicator={false}
-        contentContainerStyle={{paddingTop: insets.top + 10, paddingBottom: insets.bottom + 40}}>
+        contentContainerStyle={{paddingTop: insets.top + 10, paddingBottom: insets.bottom + 80}}>
         <View style={styles.content}>
           <View style={styles.header}>
             <Pressable onPress={() => navigation.goBack()}>

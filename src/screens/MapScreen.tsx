@@ -34,10 +34,10 @@ export function MapScreen({}: Props) {
     <View style={styles.container}>
       <ScrollView
         showsVerticalScrollIndicator={false}
-        contentContainerStyle={{paddingTop: insets.top + 10, paddingBottom: insets.bottom + 120}}>
+        contentContainerStyle={{paddingTop: insets.top + 10, paddingBottom: insets.bottom + 160}}>
         <View style={styles.content}>
           <Text style={styles.kicker}>GRAND PALACE</Text>
-          <Text style={styles.title}>Casino Map</Text>
+          <Text style={styles.title}>Map</Text>
           <View style={styles.mapWrap}>
             <ImageBackground source={casinoMapImage} style={styles.map} imageStyle={styles.mapImage}>
               {venues.map(venue => (

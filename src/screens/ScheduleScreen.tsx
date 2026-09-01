@@ -32,7 +32,7 @@ export function ScheduleScreen({}: Props) {
       <ScrollView
         contentContainerStyle={{
           paddingTop: insets.top + 10,
-          paddingBottom: insets.bottom + 120,
+          paddingBottom: insets.bottom + 160,
         }}
         showsVerticalScrollIndicator={false}>
         <View style={styles.content}>

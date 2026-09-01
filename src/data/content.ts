@@ -16,7 +16,7 @@ export const onboardingSlides = [
   {
     id: 'plan',
     image: require('./../assets/onboarding-plan.png'),
-    title: 'Plan Your Casino Evening',
+    title: 'Plan Your Evening',
     description:
       'Discover upcoming events, explore daily schedules, and see everything happening throughout the casino in one place.',
   },
@@ -56,7 +56,7 @@ export const weekDays = [
 export const events: ScheduleEvent[] = [
   {
     id: 'golden-casino-night',
-    title: 'Golden Casino Night',
+    title: 'Golden Night',
     shortDescription: 'An elegant evening of dining, live entertainment, and casino experiences.',
     fullDescription:
       'Step into a sophisticated casino evening combining live entertainment, dining, social experiences, and special activities across the venue. Follow the full program or choose the moments that fit your own evening.',
@@ -73,7 +73,7 @@ export const events: ScheduleEvent[] = [
       {id: 'live-piano-session', time: '18:45', title: 'Live Piano Session', location: 'Salon Royale', reminderOptions: [15, 30, 60]},
       {id: 'signature-dinner', time: '19:30', title: 'Signature Dinner', location: 'Signature Restaurant', reminderOptions: [15, 30, 60]},
       {id: 'main-stage-performance', time: '21:00', title: 'Main Stage Performance', location: 'Main Stage Hall', reminderOptions: [15, 30, 60]},
-      {id: 'casino-floor-experience', time: '22:30', title: 'Casino Floor Experience', location: 'Main Casino Floor', reminderOptions: [15, 30, 60]},
+      {id: 'casino-floor-experience', time: '22:30', title: 'Floor Experience', location: 'Main Casino Floor', reminderOptions: [15, 30, 60]},
       {id: 'late-night-dj-set', time: '23:30', title: 'Late Night DJ Set', location: 'Noir Lounge', reminderOptions: [15, 30, 60]},
     ],
   },
@@ -188,7 +188,7 @@ export const events: ScheduleEvent[] = [
       {id: 'champagne-reception', time: '18:45', title: 'Champagne Reception', location: 'Grand Lobby', reminderOptions: [15, 30, 60]},
       {id: 'gala-dinner', time: '19:30', title: 'Gala Dinner', location: 'Grand Ballroom', reminderOptions: [15, 30, 60]},
       {id: 'special-live-show', time: '21:00', title: 'Special Live Show', location: 'Main Stage Hall', reminderOptions: [15, 30, 60]},
-      {id: 'casino-night', time: '22:30', title: 'Casino Night', location: 'Casino Floor', reminderOptions: [15, 30, 60]},
+      {id: 'casino-night', time: '22:30', title: 'Night', location: 'Casino Floor', reminderOptions: [15, 30, 60]},
       {id: 'midnight-celebration', time: '00:00', title: 'Midnight Celebration', location: 'Skyline Bar', reminderOptions: [15, 30, 60]},
     ],
   },
@@ -211,7 +211,7 @@ export const events: ScheduleEvent[] = [
       {id: 'cocktail-session', time: '19:00', title: 'Cocktail Session', location: 'Signature Bar', reminderOptions: [15, 30, 60]},
       {id: 'dinner-experience', time: '20:00', title: 'Dinner Experience', location: 'Signature Restaurant', reminderOptions: [15, 30, 60]},
       {id: 'live-entertainment', time: '21:30', title: 'Live Entertainment', location: 'Grand Theatre', reminderOptions: [15, 30, 60]},
-      {id: 'casino-highlights', time: '22:45', title: 'Casino Floor Highlights', location: 'Casino Floor', reminderOptions: [15, 30, 60]},
+      {id: 'casino-highlights', time: '22:45', title: 'Floor Highlights', location: 'Casino Floor', reminderOptions: [15, 30, 60]},
       {id: 'weekend-party', time: '00:00', title: 'Weekend Party', location: 'Skyline Bar', reminderOptions: [15, 30, 60]},
     ],
   },
@@ -475,7 +475,7 @@ export const gameGuides: GameGuide[] = [
   },
   {
     id: 'casino-war',
-    title: 'Casino War',
+    title: 'War',
     shortDescription: 'A very simple card game with almost no learning curve and fast rounds.',
     beginnerLabel: 'Very Easy',
     image: require('./../assets/game-casino-war.png'),

@@ -22,7 +22,7 @@ export function GameDetailsScreen({navigation, route}: Props) {
     <View style={styles.container}>
       <ScrollView
         showsVerticalScrollIndicator={false}
-        contentContainerStyle={{paddingBottom: insets.bottom + 40}}>
+        contentContainerStyle={{paddingBottom: insets.bottom + 80}}>
         <View style={[styles.header, {paddingTop: insets.top + 6}]}>
           <Pressable onPress={() => navigation.goBack()}>
             <Text style={styles.back}>‹</Text>

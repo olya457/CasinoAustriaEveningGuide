@@ -1,5 +1,5 @@
 import React from 'react';
-import {Text, TouchableOpacity, View} from 'react-native';
+import {Platform, Text, TouchableOpacity, View} from 'react-native';
 import {createBottomTabNavigator} from '@react-navigation/bottom-tabs';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
 import {GamesScreen} from '../screens/GamesScreen';
@@ -33,7 +33,7 @@ export function MainTabNavigator() {
           position: 'absolute',
           left: 16,
           right: 16,
-          bottom: Math.max(insets.bottom, 20),
+          bottom: Math.max(insets.bottom, 20) + (Platform.OS === 'android' ? 20 : 0),
           height: 66,
           backgroundColor: 'rgba(10,10,10,0.96)',
           borderRadius: 24,

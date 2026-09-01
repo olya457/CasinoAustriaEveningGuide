@@ -36,7 +36,7 @@ export function ReadyScreen({}: Props) {
     <View style={styles.container}>
       <ScrollView
         showsVerticalScrollIndicator={false}
-        contentContainerStyle={{paddingTop: insets.top + 10, paddingBottom: insets.bottom + 120}}>
+        contentContainerStyle={{paddingTop: insets.top + 10, paddingBottom: insets.bottom + 160}}>
         <View style={styles.content}>
           <Text style={styles.title}>Evening Ready</Text>
           <Text style={styles.subtitle}>

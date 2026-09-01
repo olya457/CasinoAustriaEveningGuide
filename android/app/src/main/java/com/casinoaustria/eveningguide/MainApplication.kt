@@ -1,4 +1,4 @@
-package com.casinoaustriaeveningguide
+package com.casinoaustria.eveningguide
 
 import android.app.Application
 import com.facebook.react.PackageList
